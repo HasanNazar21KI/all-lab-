@@ -1,7 +1,5 @@
 # Лабораторна робота №3
 # Консольний мінімагазин
-from dis import name
-
 products = {
     1: {"name": "Ноутбук", "price": 25000.00, "stock": 5},
     2: {"name": "Мишка", "price": 450.50, "stock": 15},
@@ -12,7 +10,7 @@ products = {
 
 cart = {}
 
-admin_login = ("Nazar")
+admin_login = "Nazar"
 admin_password = "1234"
 
 # Лямбда-функція для форматування ціни
